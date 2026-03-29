@@ -1,0 +1,9 @@
+# Take input from user
+num1 = int(input("Enter the dividend: "))
+num2 = int(input("Enter the divisor: "))
+
+# Calculate remainder
+remainder = num1 % num2
+
+# Print result
+print("The remainder is:", remainder)
